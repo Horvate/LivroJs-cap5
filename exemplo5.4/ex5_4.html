@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        alert("Digite 0 para sair");
+        do {
+            // lê o número
+            const num = Number(prompt("Número: "));
+            // se num=0 ou inválido
+            if (num == 0 || isNaN(num)) {
+                // solicita confirmação do usuário
+                const sair = confirm("confirma saída?");
+                if (sair) {
+                    // sai da repetição
+                    break
+                } else {
+                    // volta ao inicio do laço
+                    continue
+                }
+            }
+            // se par,
+            if (num % 2 == 0) {
+                // mostra o doblo
+                alert(`O dobro de ${num} é: ${num * 2}`);
+                // senão,
+            } else {
+                // mostra o triplo
+                alert(`O triplo de ${num} é: ${num * 3}`);
+            }
+            // enquanto verdade (só sai do laço, pelo break)
+        } while (true)
+        alert("Bye, bye...");
+    </script>
+</body>
+</html>

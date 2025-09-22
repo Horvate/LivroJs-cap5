@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // declara variável num com let, pois ela pode ser alterada
+        // e ela será processada fora do bloco do... while
+        let num
+        // cria laço de repetição (faça...)
+        do {
+            // lê um número
+            num = Number(prompt("Número: "));
+            // se num=0 ou invalido
+            if (num == 0 || isNaN(num)) {
+                alert("Digite um número válido...");
+            }
+            // ... enquanto num=0 ou inválido
+        } while (num == 0 || isNaN(num))
+        //string que irá conter a resposta
+        let pares = `Pares entre 1 e ${num}: `;
+        for (let i = 2; i <= num; i = i +2) {
+            // condição acrescenta "ponto" depois do último número
+            if (i == num) {
+                pares = `${pares}${i}.`; 
+            } else {
+                pares = `${pares}${i}, `;
+            }
+        }
+        alert(pares);
+
+        
+        
+        
+    </script>
+</body>
+</html>
